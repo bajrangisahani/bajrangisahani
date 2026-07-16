@@ -74,7 +74,6 @@ Building modern web applications, AI-powered solutions, automation tools and pre
 - 🌐 STARDEV Portfolio
 - 🤖 AI Vision Detection
 - 🏫 Smart Classroom Scheduler
-- 🏨 Hotel Management System
 - 🎮 Immersive 3D Portfolio
 
 ---
@@ -92,7 +91,7 @@ Building modern web applications, AI-powered solutions, automation tools and pre
 
 - 🌐 Portfolio: https://stardev-portfolio.vercel.app
 - 💼 LinkedIn: https://linkedin.com/in/bajrangi-sahani-8a9958288
-- 📧 Email: your-email@example.com
+- 📧 Email: bajrangisahani039@gmail.com
 
 ---
 
