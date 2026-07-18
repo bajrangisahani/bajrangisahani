@@ -157,7 +157,7 @@ https://github.com/Vebanit
 
 💼 **LinkedIn**
 
-https://linkedin.com/in/bajrangi-sahani-8a9958288
+https://linkedin.com/in/bajrangisahani
 
 📧 **Business Email**
 
