@@ -2,17 +2,17 @@
 
 # 👋 Hi, I'm Bajrangi Sahani
 
-### 🚀 AI & Full Stack Developer
+### Founder @ Vebanit Technologies | AI & Full Stack Developer
 
-Building AI-powered applications, modern web experiences, automation tools, and scalable software solutions.
+Building Intelligent Software with AI, Automation, Cloud & Modern Web Technologies.
 
 <p align="center">
-<a href="https://stardev-portfolio.vercel.app">🌐 Portfolio</a> •
+<a href="https://vebanit-website.vercel.app/">🌐 Vebanit</a> •
 <a href="https://github.com/bajrangisahani">💻 GitHub</a> •
 <a href="https://linkedin.com/in/bajrangi-sahani-8a9958288">💼 LinkedIn</a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=bajrangisahani&label=Profile%20Views&color=6C63FF&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=bajrangisahani&label=Profile%20Views&color=10A37F&style=for-the-badge" />
 
 </div>
 
@@ -20,14 +20,43 @@ Building AI-powered applications, modern web experiences, automation tools, and 
 
 # 🚀 About Me
 
-- 🤖 Building AI-powered applications and automation tools
-- 🌐 Full Stack Web Developer
-- ⚛️ React & Modern Frontend Enthusiast
-- 🐍 Python & AI Automation Developer
-- 💻 Passionate about Open Source
-- 🚀 Building real-world software products
-- 📚 Always learning new technologies
-- 🎯 Focused on creating scalable and production-ready applications
+I'm the Founder of **Vebanit Technologies**, where I build modern software powered by Artificial Intelligence.
+
+I specialize in developing scalable applications that combine elegant user experiences with intelligent automation.
+
+### What I do
+
+- 🤖 AI Chatbots & AI Assistants
+- ⚡ AI Automation Solutions
+- 🌐 Full Stack Web Development
+- 📱 Modern Responsive Websites
+- 🧠 Generative AI Integrations
+- ☁️ Cloud-Based Applications
+- 🚀 SaaS Products
+- 🔗 REST APIs & Backend Systems
+
+---
+
+# 🏢 About Vebanit Technologies
+
+> **Building Intelligent Software.**
+
+Vebanit Technologies develops modern AI-powered software for startups, businesses and enterprises.
+
+### Services
+
+- 🤖 AI Chatbot Development
+- ⚡ AI Workflow Automation
+- 🌐 Custom Web Applications
+- 📱 Mobile Applications
+- ☁️ Cloud Solutions
+- 💼 Business Software
+- 🔗 API Development & Integration
+- 🚀 SaaS Product Development
+
+🌐 **Website**
+
+https://vebanit-website.vercel.app/
 
 ---
 
@@ -35,7 +64,7 @@ Building AI-powered applications, modern web experiences, automation tools, and 
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,python,java,nodejs,express,tailwind,mysql,firebase,vite,git,github,vscode,figma"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,python,fastapi,nodejs,express,java,tailwind,mysql,postgres,firebase,docker,git,github,vscode,figma"/>
 
 </p>
 
@@ -45,21 +74,22 @@ Building AI-powered applications, modern web experiences, automation tools, and 
 
 | Project | Description |
 |---------|-------------|
-| ⭐ **STARDEV CLI** | AI-powered Developer CLI for GitHub automation, deployments, documentation and productivity. |
-| 🌐 **STARDEV Portfolio** | Premium AI & Full Stack Developer portfolio with modern UI and animations. |
-| 🤖 **AI Vision Detection** | Computer Vision application for real-time object detection and image analysis. |
-| 🎮 **Immersive 3D Portfolio** | Interactive 3D website with modern animations and immersive user experience. |
-| 📅 **Smart Classroom Scheduler** | Intelligent timetable generation system for educational institutions. |
+| 🌐 **Vebanit Website** | Official website of Vebanit Technologies. |
+| 🤖 **STAR AI Assistant** | Intelligent AI Assistant powered by modern LLMs. |
+| 💬 **AI Business Chatbot** | Custom AI chatbot solutions for businesses. |
+| ⚡ **AI Automation Platform** | Automating business workflows using AI. |
+| 📅 **Smart Classroom Scheduler** | AI-assisted timetable generation system. |
 
 ---
 
-# 🚀 Currently Working On
+# 🚀 Current Focus
 
-- 🤖 STARDEV CLI
-- 🧠 AI Automation Projects
-- 🌐 Premium SaaS Applications
-- 💼 Freelancing
-- 🚀 Open Source Development
+- 🏢 Growing Vebanit Technologies
+- 🤖 Building AI Products
+- 🚀 Developing SaaS Platforms
+- 🌍 Working with International Clients
+- 💼 Freelancing & Consulting
+- ⭐ Open Source Contributions
 
 ---
 
@@ -89,41 +119,66 @@ Building AI-powered applications, modern web experiences, automation tools, and 
 
 # 🎯 2026 Goals
 
-- 🚀 Launch STARDEV CLI on npm
-- 🌍 Build AI-powered SaaS products
-- 💼 Work with international clients
-- ⭐ Reach 100+ GitHub Stars
-- 🤝 Contribute to Open Source
-- 📈 Build high-quality developer tools
+- 🚀 Grow Vebanit Technologies
+- 🤖 Build Production AI Products
+- 🌍 Work with Global Clients
+- ⭐ Reach 500+ GitHub Stars
+- 💼 Launch Premium SaaS Products
+- 📈 Expand Open Source Projects
+
+---
+
+# 🤝 Let's Collaborate
+
+I'm always interested in collaborating on:
+
+- AI Applications
+- SaaS Products
+- Automation Solutions
+- Startup Projects
+- Open Source
+- Full Stack Development
 
 ---
 
 # 📫 Connect With Me
 
-🌐 **Portfolio**  
-https://stardev-portfolio.vercel.app
+🌐 **Website**
 
-💻 **GitHub**  
+https://vebanit-website.vercel.app/
+
+💻 **GitHub**
+
 https://github.com/bajrangisahani
 
-💼 **LinkedIn**  
+🏢 **Company**
+
+https://github.com/Vebanit
+
+💼 **LinkedIn**
+
 https://linkedin.com/in/bajrangi-sahani-8a9958288
 
-📧 **Email**  
-bajrangisahani039@gmail.com
+📧 **Business Email**
+
+vebanit.tech@gmail.com
 
 ---
 
-# 💡 Quote
+# 💡 Motto
 
-> **"Building intelligent software that solves real-world problems."**
+> **Building Intelligent Software.**
 
 ---
 
 <div align="center">
 
-### ⭐ If you like my work, consider giving a star to my repositories!
+### ⭐ Thanks for visiting my profile!
+
+If you like my work, consider ⭐ starring my repositories.
 
 **Made with ❤️ by Bajrangi Sahani**
+
+Founder • Vebanit Technologies
 
 </div>
